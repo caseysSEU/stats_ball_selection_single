@@ -1,0 +1,80 @@
+body {
+  background-color: gray;
+  font-family: arial
+}
+
+.centered {
+  text-align: center
+}
+
+#btnDraw {
+  display: inline-block;
+  height: 60px;
+  width: 100px;
+  cursor: pointer;
+  background-color: darkgrey;
+  font-size: large;
+  font-weight: bold;
+  border-radius: 8px;
+  border: 2px solid black;
+}
+
+#btnDraw:hover {
+  background-color: #787878;
+}
+
+#btnDraw:active {
+  background-color: #444444;
+}
+
+.resultTxt {
+  font-size: 30px;
+  font-weight: bold;
+  display: inline-block;
+  width: 100%;
+}
+
+
+.circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 1px solid;
+  display: inline-block;
+}
+
+.vc {
+  margin: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+}
+
+span {
+  text-shadow: 1px 1px 0 #000,
+    -1px 1px 0 #000,
+    1px -1px 0 #000,
+    -1px -1px 0 #000,
+    0px 1px 0 #000,
+    0px -1px 0 #000,
+    -1px 0px 0 #000,
+    1px 0px 0 #000,
+    2px 2px 0 #000,
+    -2px 2px 0 #000,
+    2px -2px 0 #000,
+    -2px -2px 0 #000,
+    0px 2px 0 #000,
+    0px -2px 0 #000,
+    -2px 0px 0 #000,
+    2px 0px 0 #000,
+    1px 2px 0 #000,
+    -1px 2px 0 #000,
+    1px -2px 0 #000,
+    -1px -2px 0 #000,
+    2px 1px 0 #000,
+    -2px 1px 0 #000,
+    2px -1px 0 #000,
+    -2px -1px 0 #000;
+}
